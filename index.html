@@ -296,7 +296,7 @@ document.getElementById('soups').innerHTML=soups.map(([n,d,t,p])=>`<article clas
 const groups=[
  ['Toppings','free',['Croutons','Soup crackers','Oyster crackers','Saltines','Crispy fried onions','Tortilla strips','Potato chips','Pie crust','Toasted pumpkin seeds','Red pepper flakes','Herb mix','Lemon wedge','Egg noodles','White rice'],'two'],
  ['Protein','+3',['Shredded chicken','Mini meatballs','Chicken dumplings','Diced pastrami','Soft-boiled egg'],''],
- ['Premium toppings','+2',['Matzo ball','Kishka (derma)','Extra focaccia'],'']];
+ ['Premium toppings','+2',['Matzo ball','Kishka','Extra focaccia'],'']];
 document.getElementById('groups').innerHTML=groups.map(([t,p,items,c])=>`<div class="grp ${c}"><div class="ghead"><h3>${esc(t)}</h3>${p==='free'?'<span class="free">INCLUDED</span>':`<b>${esc(p)}</b>`}</div><ul>${items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('');
 // Form: set FORM_ENDPOINT to your form service URL (e.g. Formspree) on the live site.
 const FORM_ENDPOINT='';
